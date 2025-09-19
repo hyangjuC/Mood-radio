@@ -1,0 +1,5 @@
+{
+  "name": "MoodRadio",
+  "description": "An emotion-based music recommendation service. Write down your feelings like a radio story, and our AI DJ will curate a personalized soundtrack for you. Save your music moments in a diary and share them.",
+  "requestFramePermissions": []
+}
